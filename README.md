@@ -25,4 +25,6 @@ crear APIs y trabajar con bases de datos.
 - LinkedIn: [Mi perfil]
 - Portfolio: [Mi portfolio]
 - Email: Tobiasmc15@gmail.com
-[![My Skills](https://skillicons.dev/icons?i=js,html,css,wasm)](https://skillicons.dev)
+
+
+[![My Skills](https://skillicons.dev/icons?i=js,html,css,c,cs,cpp,docker,gi,github,nodejs,react,tailwind,ts,)](https://skillicons.dev)

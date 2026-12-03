@@ -22,7 +22,7 @@ crear APIs y trabajar con bases de datos.
 
 ## Contacto
 
-- LinkedIn: [Mi perfil]
+- LinkedIn: https://www.linkedin.com/in/tobias-muñoz-2a01682a7/
 - Portfolio: [Mi portfolio]
 - Email: Tobiasmc15@gmail.com
 

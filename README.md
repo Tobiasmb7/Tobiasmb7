@@ -1,16 +1,28 @@
-## Hi there 👋
+# ¡Hola! Soy Tobias Muñoz 👋
 
-<!--
-**Tobiasmb7/Tobiasmb7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Junior Full Stack Developer
 
-Here are some ideas to get you started:
+Estudiante avanzado de Programación en UTN.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Me interesa desarrollar aplicaciones web,
+crear APIs y trabajar con bases de datos.
+
+## Tecnologías
+
+- Frontend: HTML, CSS, JavaScript, React
+- Backend: Java, Spring Boot, Node.js, Express
+- Databases: SQL, Oracle, MySQL, MongoDB
+- Tools: Git, GitHub, Docker
+
+## Proyectos destacados
+
+- PX — Plataforma colaborativa de viajes
+- Mis Tarjetas — C#, PHP y MySQL
+- Arcane Fan Page — HTML, CSS y JavaScript
+
+## Contacto
+
+- LinkedIn: [Mi perfil]
+- Portfolio: [Mi portfolio]
+- Email: Tobiasmc15@gmail.com
+[![My Skills](https://skillicons.dev/icons?i=js,html,css,wasm)](https://skillicons.dev)

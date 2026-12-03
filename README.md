@@ -27,4 +27,4 @@ crear APIs y trabajar con bases de datos.
 - Email: Tobiasmc15@gmail.com
 
 
-[![My Skills](https://skillicons.dev/icons?i=js,html,css,c,cs,cpp,docker,gi,github,nodejs,react,tailwind,ts,)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=js,html,css,c,cs,cpp,docker,git,github,nodejs,react,tailwind,ts,)](https://skillicons.dev)
